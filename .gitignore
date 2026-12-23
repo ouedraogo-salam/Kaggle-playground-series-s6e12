@@ -1,0 +1,29 @@
+# Data and large artifacts (never commit competition data or prediction arrays)
+data/
+input/
+working/
+*.npy
+*.csv
+!results/*.csv
+*.parquet
+*.pkl
+*.feather
+*.h5
+*.keras
+*.ckpt
+
+# Kaggle credentials and secrets
+kaggle.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

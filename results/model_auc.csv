@@ -1,0 +1,17 @@
+,oof_auc
+LightGBM d3,0.83601
+LightGBM d4,0.83597
+LightGBM d6,0.83587
+XGBoost d3,0.83578
+XGBoost d4,0.83577
+CatBoost,0.83571
+XGBoost d6,0.83567
+XGBoost d2,0.83559
+XGBoost d1,0.83554
+LightGBM + FE,0.8354
+LightGBM baseline,0.83508
+FT-Transformer,0.83373
+RealMLP,0.83336
+TabM,0.83317
+LogReg splines,0.83305
+ResNet,0.8323
